@@ -38,5 +38,6 @@ f(x, y, z) = ((x ∨ z) → y') ∨ x'
 
 ## Задание 4.
 
+{x ∨ y'·z, x ∨ y, 0}
 
 ![](/dz2-variant-11/image.png)
